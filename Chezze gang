@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chez Gang</title>
+
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', sans-serif; }
+      body { background:#0a0a0a; color:white; scroll-behavior:smooth; }
+
+      header {
+        position:fixed;
+        width:100%;
+        top:0;
+        background:rgba(0,0,0,0.8);
+        backdrop-filter:blur(10px);
+        padding:15px 40px;
+        display:flex;
+        justify-content:space-between;
+        z-index:1000;
+      }
+      header h1 { letter-spacing:2px; }
+      nav a { margin-left:25px; color:#aaa; font-weight:bold; transition:0.3s; }
+      nav a:hover { color:white; }
+
+      .hero {
+        height:90vh;
+        background:linear-gradient(135deg,#111,#000,#1a1a1a);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-direction:column;
+        text-align:center;
+      }
+      .hero h2 {
+        font-size:60px;
+        background:linear-gradient(to right,#fff,#888);
+        -webkit-background-clip:text;
+        color:transparent;
+      }
+      .hero p { margin-top:15px; color:#bbb; }
+      .hero button {
+        margin-top:25px;
+        padding:12px 25px;
+        border:none;
+        background:white;
+        color:black;
+        border-radius:30px;
+        cursor:pointer;
+      }
+
+      .section { padding:100px 20px; max-width:1100px; margin:auto; }
+      .section h2 { text-align:center; margin-bottom:30px; }
+
+      .members {
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:25px;
+      }
+
+      .card {
+        background:rgba(255,255,255,0.05);
+        padding:20px;
+        border-radius:15px;
+        text-align:center;
+        transition:0.3s;
+      }
+      .card:hover {
+        transform:translateY(-8px);
+        background:rgba(255,255,255,0.1);
+      }
+
+      .card img {
+        width:120px;
+        height:120px;
+        border-radius:50%;
+        object-fit:cover;
+        border:3px solid gold;
+        margin-bottom:10px;
+      }
+
+      .profile-link {
+        display:inline-block;
+        margin-top:10px;
+        color:gold;
+        border:1px solid gold;
+        padding:5px 10px;
+        border-radius:8px;
+      }
+      .profile-link:hover {
+        background:gold;
+        color:black;
+      }
+
+      .awards {
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+      }
+
+      .award-card {
+        background:rgba(255,255,255,0.05);
+        padding:20px;
+        border-radius:15px;
+        text-align:center;
+        border-left:5px solid gold;
+      }
+
+      .award-card span {
+        font-size:30px;
+      }
+
+      footer {
+        text-align:center;
+        padding:30px;
+        background:black;
+        color:#777;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>Chezze Gang</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#members">Members</a>
+        <a href="#awards">Awards</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <h2>Chez Gang</h2>
+      <p>Move different. Think different.</p>
+    </section>
+
+    <section class="section" id="members">
+      <h2>Members</h2>
+      <div class="members">
+
+        <div class="card"><img src="https://i.pravatar.cc/150?img=1"><h3>NP chez</h3><p>Suprime court</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=2"><h3>Fran chez</h3><p>Founder</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=3"><h3>W’chez</h3><p>Congress</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=4"><h3>Lil j chez</h3><p>Co-Founder</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=5"><h3>MB chez</h3><p>Tresure</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=6"><h3>j chez</h3><p>Tung tung</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=7"><h3>m2 chez</h3><p>Congress</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=8"><h3>Jackie d</h3><p>Congress</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=9"><h3>J terry</h3><p>Congress</p><a href="#" class="profile-link">Profile</a></div>
+        <div class="card"><img src="https://i.pravatar.cc/150?img=9"><h3>Chaug chez</h3><p>Congress</p><a href="#" class="profile-link">Profile</a></div>
+
+
+      </div>
+    </section>
+
+    <section class="section" id="awards">
+      <h2>Awards</h2>
+      <div class="awards">
+
+        <div class="award-card">
+          <span>🏆</span>
+          <h3>Bully of the week</h3>
+          <p>To be chosen</p>
+        </div>
+
+        <div class="award-card">
+          <span>🔥</span>
+          <h3>Kind sol of the week</h3>
+          <p>To be chosen</p>
+        </div>
+
+        <div class="award-card">
+          <span>💯</span>
+          <h3>Geek of the week</h3>
+          <p>to be choesen</p>
+        </div>
+
+        <div class="award-card">
+          <span>🎨</span>
+          <h3>Larp of the week</h3>
+          <p>To be chosen</p>
+        </div>
+        <div class="award-card">
+          <span>💯</span>
+          <h3>Z of the week</h3>
+          <p>to be choesen</p>
+        </div>
+        <div class="award-card">
+          <span>💯</span>
+          <h3>White boy of the week</h3>
+          <p>to be choesen</p>
+        </div>
+
+
+
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Chez Gang</p>
+    </footer>
+
+  </body>
+</html>
